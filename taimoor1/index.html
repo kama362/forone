@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <a href="" class="logo">破壊</a>
+        <ul class="navlist">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#mangas">MANGAS</a></li>
+            <li><a href="#sale">SALE</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+        <div class="header-icons">
+            <a href="#" class="cart-icon" onclick="showCart()">
+                <i class='bx bx-shopping-bag'></i>
+                <span id="cartTotal" class="cart-total">$0</span>
+            </a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+    <section class="">
+        <div class="banner" id="home">
+            <div class="slider" style="--quantity:11">
+                <div class="items" style="--position:1"><img src="OIP.jfif" alt=""></div>
+                <div class="items" style="--position:2"><img src="OIP (1).jfif" alt=""></div>
+                <div class="items" style="--position:3"><img src="download1.jfif" alt=""></div>
+                <div class="items" style="--position:4"><img src="8.jfif" alt=""></div>
+                <div class="items" style="--position:5"><img src="7.jfif" alt=""></div>
+                <div class="items" style="--position:6"><img src="6.jfif" alt=""></div>
+                <div class="items" style="--position:7"><img src="5.jfif" alt=""></div>
+                <div class="items" style="--position:8"><img src="4.jfif" alt=""></div>
+                <div class="items" style="--position:9"><img src="3.jfif" alt=""></div>
+                <div class="items" style="--position:10"><img src="2.jfif" alt=""></div>
+                <div class="items" style="--position:11"><img src="9075491.jpg" alt=""></div>
+            </div>
+            <div class="content">
+                <h1>
+                    MANGA SPOILERS
+                </h1>
+                <div class="other">
+                    <h2>OF ALL ANIMES</h2>
+                </div>
+                <div class="model"></div>
+            </div>
+            
+        </div>
+    </section>
+    <section class="product" id="mangas">
+        <div class="center-t">
+            <h1>MANGAS:</h1>
+        </div>
+        <div class="product-content">
+            <div class="row">
+                <div class="pro-text">
+                    <img src="OIP.jfif">
+                    <h5>DRAGON BALL Z</h5>
+                    <p>40$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#" onclick="showPopup('Knifes', 40)"><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+    
+            <div class="row">
+                <div class="pro-text">
+                    <img src="9075491.jpg" alt="">
+                    <h5>BLUE LOCK SEASON 1</h5>
+                    <p>20$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#" onclick="showPopup('Plate set', 20)"><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+    
+            <div class="row">
+                <div class="pro-text">
+                    <img src="OIP (1).jfif" alt="">
+                    <h5>KAIJU NO:8</h5>
+                    <p>25$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#" onclick="showPopup('Spoon family', 25)"><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+    
+            <div class="row">
+                <div class="pro-text">
+                    <img src="7.jfif" alt="">
+                    <h5>FAIRY TAIL</h5>
+                    <p>27$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#" onclick="showPopup('Japanese knife', 27)"><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+    
+            <div class="row">
+                <div class="pro-text">
+                    <img src="download1.jfif" alt="">
+                    <h5>BLEACH</h5>
+                    <p>35$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#" onclick="showPopup('Heart pan', 35)"><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+    
+            <div class="row">
+                <div class="pro-text">
+                    <img src="8.jfif" alt="">
+                    <h5>BRESERK</h5>
+                    <p>10$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#" onclick="showPopup('Fork and Spoon set', 10)"><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- Add to Cart Popup Modal -->
+     <div id="popupModal" class="popup-modal">
+        <div class="popup-content">
+            <h2 id="popupProductName"></h2>
+            <p>Price: $<span id="popupProductPrice"></span></p>
+            <button id="addToCartButton" onclick="addToCart()">Add to Cart</button>
+            <button onclick="closePopup()">Close</button>
+        </div>
+    </div>
+
+    
+    <!-- sale -->
+    <section class="sale" id="sale">
+        <div class="ban">
+            <h2>WINTER SALE</h2>
+            <h1>30% OFF <br> ON NEW ARRIVAL</h1>
+            <a href="#shop.now" class="oka">SHOP NOW</a>
+        </div>
+
+    </section>
+    <section class="shop.now" id="shop.now">
+        <div class="center-b">
+            <h1>SHOP NOW:</h1>
+        </div>
+        <div class="shop-content">
+            <div class="sss">
+                <div class="shop-text">
+                    <img src="5.jfif" alt="">
+                    <h5>MATO SIHEI NO SLAVE</h5>
+                    <p>9$</p>
+                </div>
+                <div class="arrow">
+                    <a href="#"  onclick="showPopup('Chef Knife', 10)" ><i class='bx bx-shopping-bag'></i></a>
+                </div>
+            </div>
+
+            <div class="shop-content">
+                <div class="sss">
+                    <div class="shop-text">
+                        <img src="3.jfif">
+                        <h5>ONE PIECE</h5>
+                        <p>15$</p>
+                    </div>
+                    <div class="arrow">
+                        <a href="#"  onclick="showPopup('Non-Stick pan', 10)"><i class='bx bx-shopping-bag'></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-content">
+                    <div class="sss">
+                        <div class="shop-text">
+                            <img src="4.jfif" alt="">
+                            <h5>ONE PUNCH MAN</h5>
+                            <p>150$</p>
+                        </div>
+                        <div class="arrow">
+                            <a href="#"  onclick="showPopup('Stainless-steel Toaster', 10)"><i class='bx bx-shopping-bag'></i></a>
+                        </div>
+                    </div>
+
+    </section>
+    <!-- contact -->
+    <section class="contact" id="contact">
+        <h1 class="con-1">CONTACT US:</h1>
+      
+
+        <form class="form">
+
+            <input type="text" class="input" placeholder="your name" required> <br>
+            <input type="email" class="input" placeholder="email" required pattern="^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$"> <br>
+            <input type="text" class="input" placeholder="password" required pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*_=+-]).{8,12}$"><br>
+            <textarea class="input" cols="30" rows="5"></textarea> <br>
+            <input type="submit" class="input submit" value="Send Message">
+
+        </form>
+
+
+
+    </section>
+    <section class="footer">
+        <div class="main-footer">
+            <h3>破壊</h3>
+           
+            <div class="foot-icons">
+                <a href="https://www.facebook.com/"><i class='bx bxl-facebook-square'></i></a>
+                <a href="https://www.instagram.com/"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="https://x.com/?lang=en"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+
+        <div class="main-footer">
+            <h3>Explore</h3>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#product">PRODUCTS</a></li>
+            <li><a href="#sale">ON SALE</a></li>
+            <li><a href="">Compare products</a></li>
+        </div>
+
+        <div class="main-footer">
+            <h3>Our Services</h3>
+        
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="">About us</a></li>
+            <li><a href="">Feedback</a></li>
+            
+        </div>
+
+        <div class="main-footer">
+            <h3>Shopping</h3>
+            <h4>Imported Crockery</h4>
+            <h4>Expesive</h4>
+            <h4>Budget</h4>
+            <a href="assests/images/QR code.PNG"></a>
+
+        </div>
+     
+    </section>
+
+    <div class="qr"><img src="QR_code-removebg-preview.png" alt=""></div>
+    <div class="last">
+        <p>Copyright © 2025 All rights reserved | This website is the creation of taimoor ali</p>
+    </div>
+
+
+ <!-- scroll-top -->
+ <a href="#home" class="topf"><i class="bx bx-up-arrow-alt"></i></a>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="java.js"></script>
+</body>
+</html>
